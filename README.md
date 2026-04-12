@@ -8,14 +8,15 @@ Obviously related to [Abbots Morton Spaceport][], its optionally-monospaced pixe
 
 ## Design considerations
 
+Also see [the Wiki][w].
+
+[w]: https://github.com/adiabatic/abbots-morton/wiki
+
+Primarily:
+
 - Optimize for legibility.
 - The Quikscript letters are more important; design around them and their needs, not the `en-Latn` characters.
-- Be a faithful and complete recreation of the Quikscript used in Read’s own manual. In order for it to be considered “done”, I must be able to recreate all the Quikscript in The Manual, as Read & Co. wrote it. (This does not necessarily extend to random flourishes like the extra-wide ·Ooze in “Froude”.)
-- Ascenders and descenders will be almost as tall, if not _as_ tall, as the x-height. (I’m not sure how much smaller to make them. Probably not much smaller; likely a reduction by 20%, at most.)
-  - I’m not sure if the `en-Latn` cap height will be the same as the ascender height.
-- The font’s primary inspiration will be “it looks like it was written with a pen”. No serifs.
-- There will be multiple weights. I may want to start with the Bold first, because that seems like the more difficult task (say, for ·No and other letters with tight loops).
-- Quikscript Junior must look good, too.
+- Abbots Morton will be a faithful and complete recreation of the Quikscript used in Read’s own manual. In order for it to be considered “done”, I must be able to recreate all the Quikscript in The Manual, as Read & MacCormaic. wrote it. (This does not necessarily extend to random flourishes like the extra-wide ·Ooze in “Froude”.)
 
 ## Maybe one day
 
